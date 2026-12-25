@@ -381,3 +381,37 @@ body {
     flex-wrap: wrap;
   }
 }
+
+.page-nav {
+  position: sticky;
+  top: 10px;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.94);
+  padding: 6px;
+  border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(5, 150, 105, 0.14);
+}
+
+.page-section {
+  scroll-margin-top: 86px;
+  padding-top: 18px;
+  margin-top: 18px;
+  border-top: 2px dashed #a7f3d0;
+}
+
+.page-section:first-of-type {
+  border-top: none;
+  margin-top: 0;
+  padding-top: 4px;
+}
+
+.section-title {
+  text-align: center;
+  color: #065f46;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+html {
+  scroll-behavior: smooth;
+}

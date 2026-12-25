@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal Expense Tracker - Dashboard</title>
+  <title>Personal Expense Tracker</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,12 +13,14 @@
       <p>Track daily spending and understand where your money goes.</p>
     </header>
 
-    <nav class="page-nav" aria-label="Expense Tracker pages">
-      <a class="active" href="index.html">🏠 Dashboard</a>
-      <a href="summary.html">📊 Summary</a>
-      <a href="about.html">ℹ️ About</a>
+    <nav class="page-nav" aria-label="Expense Tracker sections">
+      <a href="#dashboard">🏠 Dashboard</a>
+      <a href="#summary">📊 Summary</a>
+      <a href="#about">ℹ️ About</a>
     </nav>
 
+    <section id="dashboard" class="page-section">
+      <h2 class="section-title">🏠 Dashboard</h2>
     <section class="stats" aria-label="Expense summary">
       <div class="stat-card">
         <span>Total spent</span>
@@ -96,6 +98,101 @@
 
       <ul id="expense-list"></ul>
       <p id="empty-message">No expenses yet. Add your first expense above.</p>
+    </section>
+    </section>
+
+    <section id="summary" class="page-section">
+      <h2 class="section-title">📊 Spending Summary</h2>
+    <section class="stats" aria-label="Spending insights">
+      <div class="stat-card">
+        <span>Total spent</span>
+        <strong id="summary-total">₹0</strong>
+      </div>
+      <div class="stat-card month">
+        <span>Average expense</span>
+        <strong id="summary-average">₹0</strong>
+      </div>
+      <div class="stat-card today">
+        <span>Highest category</span>
+        <strong id="summary-highest">-</strong>
+      </div>
+      <div class="stat-card count">
+        <span>Entries</span>
+        <strong id="summary-count">0</strong>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Category-wise spending</h2>
+      <div id="category-summary"></div>
+      <p id="category-empty">No expenses yet. Add an expense on the Dashboard.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Month-wise spending</h2>
+      <div id="month-summary"></div>
+      <p id="month-empty">No monthly data yet.</p>
+    </section>
+
+    </section>
+
+    <section id="about" class="page-section">
+      <h2 class="section-title">ℹ️ About This Project</h2>
+    <section class="panel">
+      <h2>Project idea</h2>
+      <p class="body-text">
+        Personal Expense Tracker helps students record daily expenses like
+        food, travel and study items. It shows total, monthly, category-wise
+        and month-wise spending, so users can understand their spending habits.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Two versions</h2>
+      <ul class="feature-list">
+        <li><strong>Python version:</strong> command-line menu, CSV file saving and simple tests</li>
+        <li><strong>Web version:</strong> dashboard, summary page, search, filters and CSV export</li>
+        <li>Both versions use the same idea: add, list, search and summarise expenses</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Features</h2>
+      <ul class="feature-list">
+        <li>Add expenses with category, description, amount and date</li>
+        <li>Dashboard cards for total, this month, today and entries</li>
+        <li>Search and category filter</li>
+        <li>Category-wise and month-wise summary with bars</li>
+        <li>Export expenses as a CSV file</li>
+        <li>Data saved in localStorage after refreshing</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Technologies used</h2>
+      <div class="chips">
+        <span>Python</span>
+        <span>CSV</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>localStorage</span>
+        <span>GitHub Pages</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>What I learned</h2>
+      <ul class="feature-list">
+        <li>Python functions, lists, dictionaries and file handling</li>
+        <li>Input validation with try / except</li>
+        <li>DOM manipulation and event handling in JavaScript</li>
+        <li>Calculating totals, averages and category summaries</li>
+        <li>Building responsive pages and publishing with GitHub Pages</li>
+      </ul>
+    </section>
+
+    <p class="builder-note">Built by Rajathi R, a 2nd-year B.E. CSE student learning Python and web development basics.</p>
     </section>
   </main>
 

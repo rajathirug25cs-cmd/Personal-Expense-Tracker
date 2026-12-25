@@ -146,6 +146,7 @@ function renderExpenses() {
       ? "No expenses yet. Add your first expense above."
       : "No expenses match this search or filter.";
   updateDashboard();
+  renderSummary();
 }
 
 function groupTotals(keyFunction) {

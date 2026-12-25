@@ -13,11 +13,11 @@ and understanding category-wise spending.
 
 https://rajathirug25cs-cmd.github.io/Personal-Expense-Tracker/
 
-## Web Version Pages
+## Web Version Sections (one page, scroll down)
 
-- **Dashboard** (`index.html`) - add, search, filter and delete expenses
-- **Summary** (`summary.html`) - category-wise and month-wise spending
-- **About** (`about.html`) - project idea, technologies and learning notes
+- **Dashboard** - add, search, filter and delete expenses
+- **Summary** - category-wise and month-wise spending
+- **About** - project idea, technologies and learning notes
 
 ## Features
 
@@ -86,7 +86,7 @@ python test_expense_tracker.py
 - Writing simple tests to check my own code
 - DOM manipulation, events and `localStorage` in JavaScript
 - Calculating totals, averages and category summaries
-- Building responsive multi-page websites and publishing with GitHub Pages
+- Building responsive one-page websites with sections and publishing with GitHub Pages
 
 ## Future Improvements
 
